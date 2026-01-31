@@ -1,0 +1,4 @@
+litellm
+pytesseract
+Pillow
+google-colab
